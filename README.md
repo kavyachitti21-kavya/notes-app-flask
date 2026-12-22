@@ -62,3 +62,6 @@ http://127.0.0.1:5000
 Author
 
 Pakanati Kavya
+## Application Screenshot
+
+![Notes App Screenshot](screenshots/notes-app.png)
